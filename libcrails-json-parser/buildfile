@@ -1,6 +1,7 @@
 intf_libs = # Interface dependencies.
 impl_libs = # Implementation dependencies.
 import intf_libs += libcrails%lib{crails}
+import intf_libs += libcrails-logger%lib{crails-logger}
 
 lib{crails-json-parser}: {hxx ixx txx cxx}{**} $impl_libs $intf_libs
 

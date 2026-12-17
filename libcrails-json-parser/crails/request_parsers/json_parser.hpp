@@ -11,6 +11,7 @@ namespace Crails
    void operator()(Context&, std::function<void(RequestParser::Status)>) const override;
   private:
     void body_received(Context&, const std::string& body) const override;
+    void on_failure(Context&, const char* message) const;
   };
 }
 

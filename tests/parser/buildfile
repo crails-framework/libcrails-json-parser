@@ -1,0 +1,3 @@
+import libs = libcrails-json-parser%lib{crails-json-parser}
+
+exe{driver}: {hxx ixx txx cxx}{**} $libs testscript{**}
